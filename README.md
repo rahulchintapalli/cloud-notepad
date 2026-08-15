@@ -28,7 +28,7 @@ Install the dependencies:
 npm install
 Start the development server:
 npm run dev
-Open your browser and visit http://localhost:5173 to see the app in action!
+Open your browser and visit readnote.in to see the app in action!
 🖌️ Design System
 The application relies heavily on a custom vanilla CSS design system located in src/index.css. It features:
 
