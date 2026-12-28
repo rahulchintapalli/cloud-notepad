@@ -7,7 +7,7 @@ const firebaseConfig = {
   projectId: "readnote-70c17",
   storageBucket: "STORAGE_BUCKET",
   messagingSenderId: "264388119887",
-  appId: "1:264388119887:web:16f1941a1f0218b43ac93a",
+  appId: "APP_ID",
   measurementId: "G-97Q7Z4JHYG"
 };
 
